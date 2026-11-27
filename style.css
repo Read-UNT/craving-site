@@ -1,0 +1,58 @@
+:root {
+  --bg: #fffaf3;
+  --card: #ffffff;
+  --ink: #1d2438;
+  --muted: #5d6680;
+  --brand: #2554d8;
+  --soft: #e3ebfc;
+  --pink: #ffd6e4;
+  --peach: #ffe3c4;
+  --mint: #d6f3e4;
+  --lilac: #e4dcff;
+  --rule: #eadfd2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1424;
+    --card: #16213a;
+    --ink: #eef2f7;
+    --muted: #a4afc8;
+    --brand: #8fb0ff;
+    --soft: #1f2d4d;
+    --pink: #4a2a3d;
+    --peach: #4a3725;
+    --mint: #1f3d33;
+    --lilac: #2f2a52;
+    --rule: #24304d;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 40px 22px 64px; }
+a { color: var(--brand); }
+header.hero { text-align: center; margin-bottom: 36px; }
+header.hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(37, 84, 216, .18); }
+h1 { font-size: 40px; margin: 16px 0 6px; letter-spacing: -.5px; }
+h2 { font-size: 24px; margin: 40px 0 12px; }
+h3 { font-size: 18px; margin: 0 0 6px; }
+.tagline { color: var(--muted); font-size: 19px; margin: 0; }
+.pills { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 12px; }
+.pills li { border-radius: 20px; padding: 14px 18px; }
+.pills li:nth-child(1) { background: var(--peach); }
+.pills li:nth-child(2) { background: var(--mint); }
+.pills li:nth-child(3) { background: var(--lilac); }
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 20px; padding: 18px 20px; margin: 12px 0; }
+.card p, .card ol, .card ul { margin: 6px 0 0; }
+.card ol, .card ul { padding-left: 22px; }
+.contact { background: var(--pink); border-radius: 20px; padding: 18px 20px; margin-top: 32px; }
+.muted { color: var(--muted); }
+footer { margin-top: 48px; color: var(--muted); font-size: 15px; text-align: center; }
+footer a { margin: 0 8px; }
+nav.top { margin-bottom: 24px; font-size: 15px; }
+.policy h2 { font-size: 21px; margin-top: 32px; }
+.policy li { margin: 4px 0; }
